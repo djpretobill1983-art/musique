@@ -1,0 +1,37 @@
+{
+  "sal": "0g7N/ojhVL6vIGG+4xzgiA==",
+  "voltas": 250000,
+  "verificador": "Ib/MkOIP73TWZBbTt26XGNtfeOcrE5sGv5AQeXCixWfqCE1/K58=",
+  "programas": {
+    "mix": {
+      "versao": "v22",
+      "data": "2026-11-23",
+      "arquivos": {
+        "windows": {
+          "nome": "Mix-Musique-Setup-2026-11-23-v22.exe",
+          "bin": "mix-windows-6b41bd4d.bin",
+          "bytes": 96777874,
+          "sha256": "10a3d5ca694aef93e85116e91cb3e2c015067d9af28350d65234fd2d12941a03"
+        },
+        "android": {
+          "nome": "Mix-Musique-ANDROID-LIGA-NA-MESA-2026-11-23-v22.apk",
+          "bin": "mix-android-339eb47c.bin",
+          "bytes": 23858147,
+          "sha256": "5f5d69c0a4e893783d8b3af3fbc0f2a1c45673444e6bf7aea0ecdcab5264ea6f"
+        }
+      }
+    },
+    "light": {
+      "versao": "1.0.0",
+      "data": "2026-12-28",
+      "arquivos": {
+        "windows": {
+          "nome": "Easy-Light-Musique-Setup-1.0.0.exe",
+          "bin": "light-windows-ede352f5.bin",
+          "bytes": 16726528,
+          "sha256": "fc0427c395753335fe68861afdc56a542aa5a8659f8565bf5a05bf0a46f867a8"
+        }
+      }
+    }
+  }
+}
