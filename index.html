@@ -506,11 +506,11 @@ a.vcard .play::after{border-left-color:var(--orange-ink)}
       </div>
       <div class="b-shot">
         <div class="b-device b-back k3" aria-hidden="true"><img src="telas/med/live-02-ajustes.webp" alt=""></div>
-        <div class="b-device b-back k2" aria-hidden="true"><img src="telas/med/dj-01-decks.webp" alt=""></div>
+        <div class="b-device b-back k2" aria-hidden="true"><img src="telas/med/dj-01-performance.webp" alt=""></div>
         <div class="b-device"><img src="telas/pc-02-overview.webp" alt="Mix Musique: visão geral do canal" width="1366" height="768"></div>
       </div>
     </div>
-    <div class="pcards"><button class="pcard" type="button" data-go="mix"><span class="pc-top"><span class="pc-t"><b>MIX</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Controle de mixers com uma interface universal.</span><div class="pc-art real"><img src="telas/med/pc-02-overview.webp" alt="Tela do Mix Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="vj"><span class="pc-top"><span class="pc-t"><b>VJ</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Vídeo, mídia e reprodução audiovisual ao vivo.</span><div class="pc-art soon"><b>VJ MUSIQUE</b><span>capturas atuais em preparação</span></div></button><button class="pcard" type="button" data-go="dj"><span class="pc-top"><span class="pc-t"><b>DJ</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Performance, criatividade e controle total.</span><div class="pc-art real"><img src="telas/med/dj-01-decks.webp" alt="Tela do DJ Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="live"><span class="pc-top"><span class="pc-t"><b>LIVE</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Soluções para eventos e transmissões ao vivo.</span><div class="pc-art real"><img src="telas/med/live-02-ajustes.webp" alt="Tela do Live Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="light"><span class="pc-top"><span class="pc-t"><b>LIGHT</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Easy Light: iluminação DMX fácil, que acompanha a música.</span><div class="pc-art real"><img src="telas/med/light-01-home.webp" alt="Tela do Easy Light Musique" loading="lazy"></div></button></div>
+    <div class="pcards"><button class="pcard" type="button" data-go="mix"><span class="pc-top"><span class="pc-t"><b>MIX</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Controle de mixers com uma interface universal.</span><div class="pc-art real"><img src="telas/med/pc-02-overview.webp" alt="Tela do Mix Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="vj"><span class="pc-top"><span class="pc-t"><b>VJ</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Vídeo, mídia e reprodução audiovisual ao vivo.</span><div class="pc-art soon"><b>VJ MUSIQUE</b><span>capturas atuais em preparação</span></div></button><button class="pcard" type="button" data-go="dj"><span class="pc-top"><span class="pc-t"><b>DJ</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Performance, criatividade e controle total.</span><div class="pc-art real"><img src="telas/med/dj-01-performance.webp" alt="Tela do DJ Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="live"><span class="pc-top"><span class="pc-t"><b>LIVE</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Soluções para eventos e transmissões ao vivo.</span><div class="pc-art real"><img src="telas/med/live-02-ajustes.webp" alt="Tela do Live Musique" loading="lazy"></div></button><button class="pcard" type="button" data-go="light"><span class="pc-top"><span class="pc-t"><b>LIGHT</b> MUSIQUE</span><span class="arrow" aria-hidden="true">→</span></span><span class="pc-d">Easy Light: iluminação DMX fácil, que acompanha a música.</span><div class="pc-art real"><img src="telas/med/light-01-home.webp" alt="Tela do Easy Light Musique" loading="lazy"></div></button></div>
   </section>
 
 
@@ -760,17 +760,82 @@ a.vcard .play::after{border-left-color:var(--orange-ink)}
             <div><button class="btn btn-primary dl-topo" type="button" data-go="downloads" data-dl-foco="dj">Download</button></div>
           </div>
           <div class="pane" data-pane="geral">
-          <div class="chips"><span class="chip">Em desenvolvimento</span></div>
-          <p class="lead">Plataforma de DJ própria, com suporte a controladores e preparada para novas formas de controle. Visual inspirado em equipamentos clássicos e modernos, com foco total em performance.</p>
-          <div class="shot-slot"><div><b>Captura de tela do DJ</b>espaço reservado para o print do software</div></div>
+          <div class="chips"><span class="chip st">Visual novo</span><span class="chip">Em desenvolvimento</span></div>
+          <p class="lead">Programa de DJ para tocar ao vivo, com dois decks, mixer, efeitos e biblioteca. Visor de LCD, ondas coloridas por frequência e resposta rápida, no mouse, no teclado ou na controladora.</p>
+          <div class="viewer" id="djviewer">
+            <div class="vbar"><span class="label">Telas reais do DJ</span></div>
+            <div class="vframe"><img id="djimg" src="telas/dj-01-performance.webp" alt="Tela Performance do DJ" width="1366" height="768"></div>
+            <p class="vcap" id="djcap"></p>
+            <div class="thumbs" role="tablist" id="djtabs" aria-label="Telas do DJ"></div>
+          </div>
+          <div class="topics">
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-01-performance.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-01-performance.webp" alt="DJ Musique: dois decks tocando, mixer, ondas e lista de músicas" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">01</span>
+                <h3>Tudo à vista</h3>
+                <p class="topic-lead">Decks, ondas e lista na mesma tela.</p>
+                <p>O nome da música, o BPM, o tom e o tempo que falta ficam acesos em um visor de LCD. A lista de músicas está sempre aberta, e as que já tocaram na noite ficam em laranja.</p>
+              </div>
+            </article>
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-02-ondas-em-pe.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-02-ondas-em-pe.webp" alt="DJ Musique: ondas em pé entre os dois pratos" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">02</span>
+                <h3>Ondas em pé ou deitadas</h3>
+                <p class="topic-lead">Você escolhe como enxergar a mixagem.</p>
+                <p>A cor mostra o que está soando: grave no vermelho, médio no verde e agudo no azul. No meio, as batidas dos dois decks se encontram e acendem em branco quando estão no tempo.</p>
+              </div>
+            </article>
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-03-mixer.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-03-mixer.webp" alt="DJ Musique: mixer aberto com as ondas em pé" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">03</span>
+                <h3>Mixer completo na tela</h3>
+                <p class="topic-lead">EQ de três faixas, kill, filtro e pré-escuta.</p>
+                <p>Cada kill fica logo abaixo do seu knob. Se você mixa na controladora, esconda o mixer com um toque e os decks ocupam o espaço.</p>
+              </div>
+            </article>
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-04-efeitos.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-04-efeitos.webp" alt="DJ Musique: echo ligado no deck A" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">04</span>
+                <h3>Efeitos na batida</h3>
+                <p class="topic-lead">Echo, flanger e reverb no tempo da música.</p>
+                <p>Aplique no deck A, no B ou no master, de um quarto de batida até quatro batidas, e dose a quantidade em um knob.</p>
+              </div>
+            </article>
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-05-biblioteca.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-05-biblioteca.webp" alt="DJ Musique: biblioteca com a fila do deck aberta" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">05</span>
+                <h3>Biblioteca, fila e Auto DJ</h3>
+                <p class="topic-lead">Aponte a pasta e o programa lê as músicas.</p>
+                <p>Ele calcula o BPM e o tom e destaca os tons que combinam com o que está tocando. Monte a fila de cada deck ou deixe o Auto DJ fazer as passagens.</p>
+              </div>
+            </article>
+            <article class="topic">
+              <a class="topic-img real" href="telas/dj-06-classico.webp" target="_blank" rel="noopener" title="Abrir a tela em tamanho grande"><img src="telas/dj-06-classico.webp" alt="DJ Musique: layout Controladora, com pratos grandes" width="1366" height="768" loading="lazy"></a>
+              <div class="topic-txt">
+                <span class="topic-n">06</span>
+                <h3>Dois visuais em um programa</h3>
+                <p class="topic-lead">Performance ou Controladora, até com a música tocando.</p>
+                <p>O visual Performance dá espaço às ondas e à lista. O Controladora traz pratos grandes e botões de equipamento. A troca é na hora, sem parar o som.</p>
+              </div>
+            </article>
+          </div>
           <div class="split">
             <ul class="feat">
-              <li>Suporte a controladores MIDI</li>
-              <li>Interface preta, laranja e branca, legível no escuro da cabine</li>
-              <li>Feito para tocar ao vivo, com resposta imediata</li>
-              <li>Base pronta para novas formas de controle</li>
+              <li>8 hot cues por música, com nome e cor</li>
+              <li>Loops, beat jump e sync que respeitam a batida</li>
+              <li>Pontos de scratch girando no prato e contador de batidas 1-2-3-4</li>
+              <li>Troca de tom e trava de tom ao mudar a velocidade</li>
+              <li>Gravação do set</li>
+              <li>Mapas prontos para Pioneer DDJ-FLX4, 400, SB3 e 200, Hercules Inpulse 200, 300 e 500 e Traktor Kontrol Z2, em fase de testes com os aparelhos</li>
+              <li>Outras controladoras MIDI: ensine cada botão pelo Aprender</li>
+              <li>Disco de controle (DVS) com timecode, em fase de testes</li>
             </ul>
-            <dl class="spec"><dt>Linha</dt><dd>Performance</dd><dt>Uso</dt><dd>DJs, festas, eventos</dd><dt>Integra com</dt><dd>Controladores MIDI</dd><dt>Status</dt><dd>Em desenvolvimento</dd></dl>
+            <dl class="spec"><dt>Linha</dt><dd>Performance</dd><dt>Uso</dt><dd>DJs, festas, eventos</dd><dt>Integra com</dt><dd>Controladoras MIDI · toca-discos com timecode</dd><dt>Sistema</dt><dd>Windows</dd><dt>Status</dt><dd>Em desenvolvimento</dd></dl>
           </div>
           <div class="actions"><span class="btn btn-primary" aria-disabled="true" data-dl="dj">Download em breve</span><button class="btn btn-line" type="button" data-go="planos" data-plano="dj">Ver planos Pro</button><button class="btn btn-line" type="button" data-go="contato">Quero testar</button></div>
         </div>
@@ -971,8 +1036,12 @@ a.vcard .play::after{border-left-color:var(--orange-ink)}
               <div class="ph real" data-go="mix" role="button" tabindex="0"><img src="telas/pc-01-faders.webp" alt="Mix: tela de faders" loading="lazy"><div class="ov"><b>Mix · Faders</b><span>interface do software</span></div></div>
               <div class="ph real" data-go="mix" role="button" tabindex="0"><img src="telas/pc-07-plugins.webp" alt="Mix: plugin Auto Fader" loading="lazy"><div class="ov"><b>Mix · Auto Fader</b><span>interface do software</span></div></div>
               <div class="ph real" data-go="mix" role="button" tabindex="0"><img src="telas/pc-02-overview.webp" alt="Mix: visão geral do canal" loading="lazy"><div class="ov"><b>Mix · Canal</b><span>interface do software</span></div></div>
-              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-01-decks.webp" alt="DJ: dois decks e mixer" loading="lazy"><div class="ov"><b>DJ · Decks</b><span>interface do software</span></div></div>
-              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-02-efeitos.webp" alt="DJ: painel de efeitos" loading="lazy"><div class="ov"><b>DJ · Efeitos</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-01-performance.webp" alt="DJ Musique: dois decks tocando, mixer, ondas e lista de músicas" loading="lazy"><div class="ov"><b>DJ · Performance</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-02-ondas-em-pe.webp" alt="DJ Musique: ondas em pé entre os dois pratos" loading="lazy"><div class="ov"><b>DJ · Ondas em pé</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-03-mixer.webp" alt="DJ Musique: mixer aberto com as ondas em pé" loading="lazy"><div class="ov"><b>DJ · Mixer</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-04-efeitos.webp" alt="DJ Musique: echo ligado no deck A" loading="lazy"><div class="ov"><b>DJ · Efeitos</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-05-biblioteca.webp" alt="DJ Musique: biblioteca com a fila do deck aberta" loading="lazy"><div class="ov"><b>DJ · Biblioteca</b><span>interface do software</span></div></div>
+              <div class="ph real" data-go="dj" role="button" tabindex="0"><img src="telas/dj-06-classico.webp" alt="DJ Musique: layout Controladora, com pratos grandes" loading="lazy"><div class="ov"><b>DJ · Clássico</b><span>interface do software</span></div></div>
               <div class="ph"><b>VJ Musique</b><span>Capturas da versão atual em preparação</span></div>
               <div class="ph real" data-go="live" role="button" tabindex="0"><img src="telas/live-02-ajustes.webp" alt="Live: ajustes sugeridos por canal" loading="lazy"><div class="ov"><b>Live · Ajustes</b><span>interface do software</span></div></div>
               <div class="ph real" data-go="live" role="button" tabindex="0"><img src="telas/live-01-painel.webp" alt="Live: painel de operação" loading="lazy"><div class="ov"><b>Live · Painel</b><span>interface do software</span></div></div>
@@ -1266,6 +1335,15 @@ a.vcard .play::after{border-left-color:var(--orange-ink)}
     const mostra=(k,rola)=>{ const s=LSHOTS[k]; img.src="telas/light-"+s[0]+".webp"; img.alt="Tela "+s[1]+" do Easy Light"; cap.innerHTML="<b>"+String(k+1).padStart(2,"0")+" · "+s[1].toUpperCase()+"</b><span>"+s[2]+"</span>";
       [...vt.children].forEach((b,i)=>b.setAttribute("aria-selected",String(i===k))); if(rola){ const t=vt.children[k]; vt.scrollTo({left:t.offsetLeft-(vt.clientWidth-t.offsetWidth)/2,behavior:reduce?"auto":"smooth"}); } };
     LSHOTS.forEach((s,i)=>{ const b=document.createElement("button"); b.type="button"; b.className="thumb"; b.setAttribute("role","tab"); b.innerHTML=`<img src="telas/mini/light-${s[0]}.webp" alt="" loading="lazy"><span>${String(i+1).padStart(2,"0")} ${s[1]}</span>`; b.addEventListener("click",()=>mostra(i,true)); vt.appendChild(b); });
+    mostra(0);
+  })();
+
+  const DJSHOTS=[["01-performance", "Performance", "Dois decks, mixer, ondas e a lista de músicas em uma tela só."], ["02-ondas-em-pe", "Ondas em pé", "As ondas no centro, entre os pratos, com o encontro das batidas no meio."], ["03-mixer", "Mixer", "O mixer aberto junto das ondas: EQ, kill, filtro, fones e VU."], ["04-efeitos", "Efeitos", "Echo, flanger e reverb no tempo da música, no deck ou no master."], ["05-biblioteca", "Biblioteca", "BPM, tom e a fila de cada deck, com as músicas já tocadas em laranja."], ["06-classico", "Clássico", "O layout Controladora, com pratos grandes e cara de equipamento."]];
+  (function(){ /* visualizador de telas do DJ */
+    const vt=document.getElementById("djtabs"), img=document.getElementById("djimg"), cap=document.getElementById("djcap");
+    const mostra=(k,rola)=>{ const s=DJSHOTS[k]; img.src="telas/dj-"+s[0]+".webp"; img.alt="Tela "+s[1]+" do DJ"; cap.innerHTML="<b>"+String(k+1).padStart(2,"0")+" · "+s[1].toUpperCase()+"</b><span>"+s[2]+"</span>";
+      [...vt.children].forEach((b,i)=>b.setAttribute("aria-selected",String(i===k))); if(rola){ const t=vt.children[k]; vt.scrollTo({left:t.offsetLeft-(vt.clientWidth-t.offsetWidth)/2,behavior:reduce?"auto":"smooth"}); } };
+    DJSHOTS.forEach((s,i)=>{ const b=document.createElement("button"); b.type="button"; b.className="thumb"; b.setAttribute("role","tab"); b.innerHTML=`<img src="telas/mini/dj-${s[0]}.webp" alt="" loading="lazy"><span>${String(i+1).padStart(2,"0")} ${s[1]}</span>`; b.addEventListener("click",()=>mostra(i,true)); vt.appendChild(b); });
     mostra(0);
   })();
 

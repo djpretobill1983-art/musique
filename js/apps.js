@@ -36,7 +36,7 @@ window.MUSIQUE_DOWNLOADS = {
   dj: {
     nome: "DJ",
     descricao: "Performance musical.",
-    imagem: "telas/med/dj-01-decks.webp",
+    imagem: "telas/med/dj-01-performance.webp",
     windows: { url: "" },
     mac: { url: "" },
     linux: { url: "" },
